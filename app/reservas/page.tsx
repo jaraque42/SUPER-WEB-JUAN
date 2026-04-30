@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 
 export default function ReservasPage() {
   const [step, setStep] = useState<"form" | "calendar">("form")
@@ -11,6 +11,21 @@ export default function ReservasPage() {
     email: "",
     notas: "",
   })
+
+  useEffect(() => {
+    const search = new URLSearchParams(window.location.search)
+    const name = (search.get("name") ?? "").trim()
+    const email = (search.get("email") ?? "").trim()
+    const notes = (search.get("notes") ?? "").trim()
+
+    if (!name && !email && !notes) return
+
+    setFormData((prev) => ({
+      nombre: prev.nombre || name,
+      email: prev.email || email,
+      notas: prev.notas || notes,
+    }))
+  }, [])
 
   const calUrl = process.env.NEXT_PUBLIC_CAL_COM_URL ?? "https://cal.com/juan-araque"
 

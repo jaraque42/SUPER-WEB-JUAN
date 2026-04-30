@@ -1,3 +1,5 @@
+import Link from "next/link"
+
 export default function Servicios() {
   const servicios = [
     {
@@ -31,6 +33,29 @@ export default function Servicios() {
             Planes flexibles y adaptados a tu modelo de negocio.
           </p>
         </div>
+
+        <div className="mb-10 overflow-hidden rounded-[32px] border border-white/10 bg-gradient-to-r from-emerald-300/15 via-cyan-300/10 to-transparent p-8">
+          <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p className="text-xs uppercase tracking-[0.25em] text-white/50">
+                Nuevo
+              </p>
+              <h2 className="mt-2 text-xl font-semibold text-white">
+                Webs tipo plantilla (rápidas y listas para vender)
+              </h2>
+              <p className="mt-2 text-sm text-white/65">
+                Elige una plantilla por sector, rellena un brief express y agenda una entrevista.
+              </p>
+            </div>
+            <Link
+              href="/plantillas"
+              className="inline-flex items-center justify-center rounded-full bg-emerald-300 px-6 py-3 text-sm font-semibold text-black transition hover:bg-emerald-200 hover:translate-y-[-1px]"
+            >
+              Ver plantillas
+            </Link>
+          </div>
+        </div>
+
         <div className="grid gap-6 md:grid-cols-3">
           {servicios.map((s) => (
             <div

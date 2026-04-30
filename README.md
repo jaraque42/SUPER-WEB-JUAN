@@ -20,6 +20,25 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Variables de entorno (Vercel / local)
+
+### Supabase (leads)
+- `NEXT_PUBLIC_SUPABASE_URL`: URL del proyecto Supabase.
+- `SUPABASE_SERVICE_ROLE_KEY`: service role key (solo servidor) para insertar/leer leads.
+
+### Email (Resend)
+- `RESEND_API_KEY`: API key de Resend.
+- `RESEND_FROM`: remitente verificado (ej: `leads@tudominio.com`).
+- `LEADS_TO`: tu email para recibir leads (ej: `tuemail@gmail.com`).
+
+### Admin `/admin/leads`
+- `ADMIN_USER`: usuario Basic Auth.
+- `ADMIN_PASSWORD`: contraseña Basic Auth.
+- `ADMIN_IP_ALLOWLIST` (opcional): lista de IPs permitidas separadas por coma.
+
+### Reservas (Cal.com)
+- `NEXT_PUBLIC_CAL_COM_URL` (opcional): URL base de Cal.com (por defecto `https://cal.com/juan-araque`).
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

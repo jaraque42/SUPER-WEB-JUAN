@@ -1,5 +1,7 @@
 "use client"
 
+import Link from "next/link"
+
 export default function Home() {
   return (
     <main className="min-h-screen px-6 pb-24 pt-16 lg:pt-24">
@@ -17,18 +19,18 @@ export default function Home() {
               sitio rápido, claro y con foco en conversión.
             </h2>
             <div className="flex flex-wrap gap-3">
-              <a
-                href="/reservas"
+              <Link
+                href="/plantillas"
                 className="rounded-full bg-emerald-300 px-6 py-3 text-sm font-semibold text-black transition hover:bg-emerald-200 hover:translate-y-[-1px]"
               >
-                Agendar cita con Juan
-              </a>
-              <a
-                href="/sobre-mi"
+                Ver plantillas
+              </Link>
+              <Link
+                href="/reservas"
                 className="rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white/80 transition hover:border-white/60"
               >
-                Saber más
-              </a>
+                Agendar entrevista
+              </Link>
             </div>
             <div className="flex flex-wrap gap-6 text-xs text-white/50">
               <span>Tiempo medio: 2-4 semanas</span>
@@ -203,12 +205,12 @@ export default function Home() {
           Hablemos sobre cómo podemos escalar tu negocio con una web de alto impacto.
         </p>
         <div className="mt-10 flex justify-center gap-4">
-          <a
-            href="/reservas"
+          <Link
+            href="/plantillas"
             className="rounded-full bg-emerald-300 px-8 py-4 text-sm font-semibold text-black transition hover:scale-[1.02]"
           >
-            Ir a cita con Juan
-          </a>
+            Empezar con una plantilla
+          </Link>
         </div>
       </section>
     </main>
